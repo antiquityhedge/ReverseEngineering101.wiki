@@ -1,4 +1,4 @@
-#🛠️ Step 1: Set Up the Virtual Machine
+#Step 1: Set Up the Virtual Machine
 
 You need an isolated environment to run the software safely while monitoring it.
 A. Install Virtualization Software
@@ -13,7 +13,7 @@ Ensure the VM has: ✅ Bridged Networking Mode (for real network access)
 ✅ Snapshots Enabled (for rolling back if needed)
 ✅ Hypervisor Extensions Enabled (for best performance)
 
-#🔍 Step 2: System Call & Registry Monitoring
+#Step 2: System Call & Registry Monitoring
 
 To track how the program interacts with Windows or Linux, install monitoring tools.
 A. Windows Monitoring
@@ -47,7 +47,7 @@ sudo sysdig -w sysdig_capture.scap
 
 (Use sysdig_capture.scap for AI analysis)
 
-# 🌐 Step 3: Network Monitoring & Spoofing
+#Step 3: Network Monitoring & Spoofing
 
 To analyze how the software connects to the internet, use packet sniffing and interception.
 A. Capture Network Traffic (Windows/Linux)
@@ -107,7 +107,7 @@ while True:
 
 If the trial software logs your keystrokes → 🚩 Possible spyware behavior
 
-#🤖 Step 5: AI-Assisted Log Analysis
+#Step 5: AI-Assisted Log Analysis
 
 Now, we feed all collected logs into an AI pipeline to find anomalies.
 A. Install AI Dependencies
@@ -145,7 +145,7 @@ AI Outputs:
 ✅ Flags suspicious process injections
 ✅ Identifies network requests to unknown domains
 
-#📊 Step 6: Data Visualization & Anomaly Detection
+#Step 6: Data Visualization & Anomaly Detection
 
 To visualize behavior, use ELK Stack (Elasticsearch, Logstash, Kibana).
 A. Send Logs to ELK for Visualization
